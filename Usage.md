@@ -6,7 +6,7 @@ During the first phase of the network creation, the network will start to grow h
 
 Roads start to grow after all highways are finished (to avoid early intersections with highways). Roads grow towards random directions
 
-
+![Road Network](https://www.dropbox.com/s/cnmb6wk2qtvjlgi/out.svg?raw=1)
 
 
 ## Configuration
