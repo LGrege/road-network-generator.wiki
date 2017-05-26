@@ -1,6 +1,6 @@
 ## How does it work?
 
-During the first phase of the network creation, the network will start to grow highways from predefined start positions. In each step a highway segment will be generated, growing further towards the target points.
+During the first phase of the network creation, the network will start to grow highways from predefined start positions (shown in green on the resulting images). In each step a highway segment will be generated, growing further towards the target points.
 
 ![Highways](https://www.dropbox.com/s/hwuaiaan90d21vo/highwayOnly.svg?raw=1)
 
