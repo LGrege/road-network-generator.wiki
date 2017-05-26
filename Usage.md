@@ -2,6 +2,7 @@
 
 During the first phase of the network creation, the network will start to grow highways from predefined start positions. In each step a highway segment will be generated, growing further towards the target points.
 
+![Highway Branches](https://www.dropbox.com/s/hwuaiaan90d21vo/highwayOnly.svg?dl=0)
 
 
 ## Configuration
