@@ -3,4 +3,4 @@ Welcome to the RoadNetworkGenerator wiki! This projects aims at creating realist
 
 ![Road Network](https://www.dropbox.com/s/cnmb6wk2qtvjlgi/out.svg?raw=1)
 
-Click [here](https://github.com/LGrege/RoadNetworkGenerator/wiki/Usage/_edit) to learn how to use it
+Click [here](https://github.com/LGrege/RoadNetworkGenerator/wiki/Usage) to learn how to use it
